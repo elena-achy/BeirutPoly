@@ -1,1 +1,3 @@
 This is documentation about BeirutPoly
+
+it is a monopoly based in Beirut for games
